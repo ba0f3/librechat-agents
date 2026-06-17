@@ -81,9 +81,9 @@
     }
   },
   "dependencies": {
-    "@langchain/anthropic": "^0.3.24",
+    "@langchain/anthropic": "^1.4.0",
     "@langchain/aws": "^0.1.12",
-    "@langchain/community": "^0.3.47",
+    "@langchain/community": "^1.1.29",
     "@langchain/core": "^0.3.62",
     "@langchain/deepseek": "^0.0.2",
     "@langchain/google-genai": "^0.2.13",
@@ -110,7 +110,7 @@
     "@rollup/plugin-commonjs": "^28.0.3",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^15.2.3",
-    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^12.1.2",
     "@swc/core": "^1.6.13",
     "@types/jest": "^29.5.14",
